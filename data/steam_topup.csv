@@ -1,13 +1,13 @@
 wallet,seller,rub_per_unit,overpay,arrives_per_1000_rub,sales_all_time,rating,most_bought
-RUB,Plumid,1.044,0.044,957.9,663473,4.9,False
-RUB,LegitMarket,1.044,0.044,957.9,364213,4.9,False
-RUB,GGMONEY,1.044,0.044,957.9,205116,4.9,False
-RUB,GPay Market,1.0451,0.0451,956.8,31768,5,False
-RUB,popolni_live,1.05,0.05,952.4,1225873,4.9,False
-RUB,Igromagaz,1.054,0.054,948.8,6528329,4.9,True
-KZT,FowGame,0.1889,0.0337,5293.8,723,5,False
-KZT,CrabPay,0.19,0.0398,5263.2,8546,5,False
-KZT,TwitchPrimes,0.19,0.0398,5263.2,380,5,False
-KZT,SteamGifts official,0.1904,0.042,5252.1,169,5,False
-KZT,LootGame,0.193,0.0562,5181.3,20,5,False
-KZT,Global Games,0.198,0.0835,5050.5,1672682,4.9,True
+RUB,Plumid,1.044,0.044,957.9,666110,4.9,False
+RUB,LegitMarket,1.044,0.044,957.9,364447,4.9,False
+RUB,GGMONEY,1.044,0.044,957.9,205269,4.9,False
+RUB,GPay Market,1.0451,0.0451,956.8,31784,5,False
+RUB,DarkAwe,1.05,0.05,952.4,124903,4.9,False
+RUB,Igromagaz,1.054,0.054,948.8,6533154,4.9,True
+KZT,FowGame,0.1878,0.0504,5324.8,764,5,False
+KZT,SteamGifts official,0.1878,0.0504,5324.8,170,5,False
+KZT,CrabPay,0.189,0.0571,5291.0,8578,5,False
+KZT,LegitMarket,0.1899,0.0621,5265.9,12122,4.9,False
+KZT,TwitchPrimes,0.19,0.0627,5263.2,417,5,False
+KZT,Global Games,0.198,0.1074,5050.5,1676395,4.9,True
