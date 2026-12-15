@@ -1,18 +1,21 @@
 service,tariff,offers,own_account_month_from_rub,own_account_month_median_rub,ready_account_month_from_rub,shared_access_from_rub,url
-ChatGPT,ChatGPT Plus,43,2095.0,2349.0,749.0,,https://key-radar.ru/ai-chatgpt.html
-Claude,Claude Pro,85,2599.0,2599.0,9299.0,,https://key-radar.ru/ai-claude.html
-Gemini,Google AI Pro,34,1677.0,,999.0,,https://key-radar.ru/ai-gemini.html
-Cursor,Cursor Plus,78,1199.0,1699.0,1099.0,,https://key-radar.ru/ai-cursor.html
-Suno,Suno Pro,36,989.0,1386.0,979.0,,https://key-radar.ru/ai-suno.html
-Perplexity,Perplexity Pro,64,2189.0,2350.0,1349.0,,https://key-radar.ru/ai-perplexity.html
-Character AI,Character AI Lite,74,200.0,,908.0,,https://key-radar.ru/ai-character-ai.html
-Grok,Grok Plus,115,849.0,901.0,700.0,,https://key-radar.ru/ai-grok.html
-Midjourney,Midjourney Basic,107,1300.0,,1499.0,,https://key-radar.ru/ai-midjourney.html
-ChatGPT Pro,ChatGPT Pro,42,8275.0,9999.5,12933.0,,https://key-radar.ru/ai-chatgpt-pro.html
-Freepik,Freepik Premium,81,1599.0,2145.0,1698.0,,https://key-radar.ru/ai-freepik.html
-Higgsfield,Higgsfield Basic,85,1237.0,,,,https://key-radar.ru/ai-higgsfield.html
-Kling,Kling Standard,89,745.0,905.0,999.0,,https://key-radar.ru/ai-kling.html
-Krea,Krea Basic,108,1149.0,,1248.0,,https://key-radar.ru/ai-krea.html
+ChatGPT,ChatGPT Plus,46,2095.0,2399.0,749.0,,https://key-radar.ru/ai-chatgpt.html
+Claude,Claude Pro,85,2599.0,2599.0,8990.0,,https://key-radar.ru/ai-claude.html
+Gemini,Google AI Pro,32,1993.0,2570.0,2498.0,,https://key-radar.ru/ai-gemini.html
+Cursor,Cursor Plus,76,1140.0,1699.0,1099.0,,https://key-radar.ru/ai-cursor.html
+Suno,Suno Pro,40,989.0,1386.0,1420.0,,https://key-radar.ru/ai-suno.html
+Perplexity,Perplexity Pro,61,2189.0,2350.0,1349.0,,https://key-radar.ru/ai-perplexity.html
+Character AI,Character AI Lite,72,200.0,,908.0,,https://key-radar.ru/ai-character-ai.html
+Grok,Grok Plus,100,849.0,950.0,700.0,,https://key-radar.ru/ai-grok.html
+Midjourney,Midjourney Basic,113,1300.0,,1499.0,,https://key-radar.ru/ai-midjourney.html
+ChatGPT Pro,ChatGPT Pro,41,8275.0,9999.5,12933.0,,https://key-radar.ru/ai-chatgpt-pro.html
+Freepik,Freepik Premium,86,1599.0,2100.0,1698.0,,https://key-radar.ru/ai-freepik.html
+Higgsfield,Higgsfield Basic,83,1237.0,,,,https://key-radar.ru/ai-higgsfield.html
+Kling,Kling Standard,97,745.0,900.0,999.0,,https://key-radar.ru/ai-kling.html
+Krea,Krea Basic,96,1149.0,,1248.0,,https://key-radar.ru/ai-krea.html
 Tripo,Tripo Starter,54,175.0,,175.0,,https://key-radar.ru/ai-tripo.html
-Gamma,Gamma Plus,135,450.0,686.0,380.0,,https://key-radar.ru/ai-gamma.html
-ElevenLabs,ElevenLabs Starter,104,599.0,999.0,387.0,,https://key-radar.ru/ai-elevenlabs.html
+KIMI,KIMI Plus,88,1600.0,2159.0,,,https://key-radar.ru/ai-kimi.html
+OpenCode,OpenCode Go,42,990.0,1004.0,1626.0,,https://key-radar.ru/ai-opencode.html
+Meshy,Meshy Pro,75,319.0,2070.0,463.0,,https://key-radar.ru/ai-meshy.html
+Gamma,Gamma Plus,134,450.0,686.0,380.0,,https://key-radar.ru/ai-gamma.html
+ElevenLabs,ElevenLabs Starter,105,599.0,999.0,387.0,,https://key-radar.ru/ai-elevenlabs.html
