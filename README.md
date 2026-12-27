@@ -1,6 +1,6 @@
 # Цены на подписки нейросетей и пополнение Steam в России
 
-Открытый индекс цен [KeyRadar](https://key-radar.ru/) — агрегатора предложений продавцов на ggsel.net. **Данные на 26 декабря 2026, 03:32 МСК.** Файл обновляется автоматически раз в сутки, на сайте цены обновляются каждый час.
+Открытый индекс цен [KeyRadar](https://key-radar.ru/) — агрегатора предложений продавцов на ggsel.net. **Данные на 27 декабря 2026, 04:42 МСК.** Файл обновляется автоматически раз в сутки, на сайте цены обновляются каждый час.
 
 Главное правило индекса: самая низкая цена на маркетплейсе обычно не полноценный товар. Поэтому подписка **на ваш собственный аккаунт** и **готовый аккаунт продавца** считаются отдельно, а «от» — только у надёжных продавцов (рейтинг от 4,7 и хотя бы 20 продаж).
 
@@ -8,26 +8,26 @@
 
 | Сервис | Тариф | На ваш аккаунт, месяц от | На ваш аккаунт, медиана | Готовый аккаунт, месяц от | Предложений |
 |---|---|---|---|---|---|
-| [ChatGPT](https://key-radar.ru/ai-chatgpt.html) | ChatGPT Plus | 1 999 ₽ | 2 399 ₽ | 999 ₽ | 42 |
-| [Claude](https://key-radar.ru/ai-claude.html) | Claude Pro | 2 599 ₽ | 2 949 ₽ | 5 399 ₽ | 92 |
-| [Gemini](https://key-radar.ru/ai-gemini.html) | Google AI Pro | 1 899 ₽ | — | 1 490 ₽ | 34 |
-| [Cursor](https://key-radar.ru/ai-cursor.html) | Cursor Plus | 800 ₽ | 1 499 ₽ | 950 ₽ | 76 |
-| [Suno](https://key-radar.ru/ai-suno.html) | Suno Pro | 1 099 ₽ | 1 099 ₽ | 1 450 ₽ | 47 |
-| [Perplexity](https://key-radar.ru/ai-perplexity.html) | Perplexity Pro | 2 189 ₽ | 2 344 ₽ | 1 349 ₽ | 61 |
-| [Character AI](https://key-radar.ru/ai-character-ai.html) | Character AI Lite | 623 ₽ | — | 623 ₽ | 60 |
-| [Grok](https://key-radar.ru/ai-grok.html) | Grok Plus | 799 ₽ | 899 ₽ | 700 ₽ | 116 |
-| [Midjourney](https://key-radar.ru/ai-midjourney.html) | Midjourney Basic | 1 300 ₽ | — | 1 499 ₽ | 117 |
-| [ChatGPT Pro](https://key-radar.ru/ai-chatgpt-pro.html) | ChatGPT Pro | 8 275 ₽ | 8 999 ₽ | 12 933 ₽ | 41 |
-| [Freepik](https://key-radar.ru/ai-freepik.html) | Freepik Premium | 1 599 ₽ | 2 145 ₽ | 1 698 ₽ | 82 |
-| [Higgsfield](https://key-radar.ru/ai-higgsfield.html) | Higgsfield Starter | 1 899 ₽ | 2 199 ₽ | 2 349 ₽ | 84 |
-| [Kling](https://key-radar.ru/ai-kling.html) | Kling Standard | 745 ₽ | 913 ₽ | 999 ₽ | 91 |
-| [Krea](https://key-radar.ru/ai-krea.html) | Krea Basic | 1 149 ₽ | 1 299 ₽ | 1 248 ₽ | 103 |
-| [Tripo](https://key-radar.ru/ai-tripo.html) | Tripo Starter | 175 ₽ | — | 175 ₽ | 59 |
-| [KIMI](https://key-radar.ru/ai-kimi.html) | KIMI Plus | 1 600 ₽ | 2 089 ₽ | — | 94 |
-| [OpenCode](https://key-radar.ru/ai-opencode.html) | OpenCode Go | 999 ₽ | 1 219 ₽ | 1 248 ₽ | 50 |
-| [Meshy](https://key-radar.ru/ai-meshy.html) | Meshy Pro | 450 ₽ | 1 941 ₽ | 463 ₽ | 76 |
-| [Gamma](https://key-radar.ru/ai-gamma.html) | Gamma Plus | 450 ₽ | 742 ₽ | 380 ₽ | 134 |
-| [ElevenLabs](https://key-radar.ru/ai-elevenlabs.html) | ElevenLabs Starter | 599 ₽ | 999 ₽ | 387 ₽ | 88 |
+| [ChatGPT](https://key-radar.ru/ai-chatgpt.html) | ChatGPT Plus | 1 999 ₽ | 2 399 ₽ | 749 ₽ | 41 |
+| [Claude](https://key-radar.ru/ai-claude.html) | Claude Pro | 2 599 ₽ | 2 599 ₽ | 5 999 ₽ | 95 |
+| [Gemini](https://key-radar.ru/ai-gemini.html) | Google AI Pro | 699 ₽ | 2 480 ₽ | 1 380 ₽ | 32 |
+| [Cursor](https://key-radar.ru/ai-cursor.html) | Cursor Plus | 800 ₽ | 1 299 ₽ | 950 ₽ | 76 |
+| [Suno](https://key-radar.ru/ai-suno.html) | Suno Pro | 1 099 ₽ | 1 099 ₽ | 1 420 ₽ | 51 |
+| [Perplexity](https://key-radar.ru/ai-perplexity.html) | Perplexity Pro | 2 189 ₽ | 2 380 ₽ | 1 349 ₽ | 63 |
+| [Character AI](https://key-radar.ru/ai-character-ai.html) | Character AI Lite | 270 ₽ | — | 623 ₽ | 64 |
+| [Grok](https://key-radar.ru/ai-grok.html) | Grok Plus | 799 ₽ | 899 ₽ | 700 ₽ | 124 |
+| [Midjourney](https://key-radar.ru/ai-midjourney.html) | Midjourney Basic | 1 300 ₽ | — | 1 499 ₽ | 119 |
+| [ChatGPT Pro](https://key-radar.ru/ai-chatgpt-pro.html) | ChatGPT Pro | 8 275 ₽ | 9 000 ₽ | 12 933 ₽ | 39 |
+| [Freepik](https://key-radar.ru/ai-freepik.html) | Freepik Premium | 1 599 ₽ | 2 100 ₽ | 1 698 ₽ | 87 |
+| [Higgsfield](https://key-radar.ru/ai-higgsfield.html) | Higgsfield Starter | 1 900 ₽ | 2 136 ₽ | 2 349 ₽ | 75 |
+| [Kling](https://key-radar.ru/ai-kling.html) | Kling Standard | 745 ₽ | 887 ₽ | 999 ₽ | 111 |
+| [Krea](https://key-radar.ru/ai-krea.html) | Krea Basic | 1 149 ₽ | 1 299 ₽ | 1 248 ₽ | 97 |
+| [Tripo](https://key-radar.ru/ai-tripo.html) | Tripo Starter | 175 ₽ | — | 175 ₽ | 57 |
+| [KIMI](https://key-radar.ru/ai-kimi.html) | KIMI Plus | 1 600 ₽ | 2 089 ₽ | — | 91 |
+| [OpenCode](https://key-radar.ru/ai-opencode.html) | OpenCode Go | 998 ₽ | 1 124 ₽ | 1 545 ₽ | 44 |
+| [Meshy](https://key-radar.ru/ai-meshy.html) | Meshy Pro | 450 ₽ | 1 870 ₽ | 463 ₽ | 76 |
+| [Gamma](https://key-radar.ru/ai-gamma.html) | Gamma Plus | 450 ₽ | 742 ₽ | 380 ₽ | 128 |
+| [ElevenLabs](https://key-radar.ru/ai-elevenlabs.html) | ElevenLabs Starter | 599 ₽ | 999 ₽ | 387 ₽ | 85 |
 
 Медиана — при 5 и более лотах на 1 месяц у надёжных продавцов. «Готовый аккаунт» — учётная запись продавца: дешевле, но при блокировке пропадут подписка и история. Полные таблицы, способы подключения и риски — на страницах сервисов: [нейросети](https://key-radar.ru/nejroseti.html).
 
@@ -39,12 +39,12 @@
 
 | Продавец | Придёт | Переплата | Продаж |
 |---|---|---|---|
-| GPay Market | 957 ₽ | 4,5% | 33 240 |
-| DarkAwe | 952 ₽ | 5,0% | 189 293 |
-| PROMARKET88 | 952 ₽ | 5,0% | 20 397 |
-| KONSOL SHOP | 952 ₽ | 5,0% | 7 321 |
-| KalinowskyStore | 952 ₽ | 5,0% | 2 951 |
-| Dream1314 (самый покупаемый) | 931 ₽ | 7,4% | 2 321 067 |
+| GPay Market | 957 ₽ | 4,5% | 33 284 |
+| DarkAwe | 952 ₽ | 5,0% | 189 422 |
+| PROMARKET88 | 952 ₽ | 5,0% | 20 419 |
+| KONSOL SHOP | 952 ₽ | 5,0% | 7 331 |
+| KalinowskyStore | 952 ₽ | 5,0% | 2 986 |
+| Dream1314 (самый покупаемый) | 931 ₽ | 7,4% | 2 321 865 |
 
 ### Казахстанский кошелёк: сколько тенге придёт за 1 000 ₽
 
@@ -52,12 +52,12 @@
 
 | Продавец | Придёт | Переплата к курсу ЦБ | Продаж |
 |---|---|---|---|
-| Plumid | 5 350 ₸ | 4,8% | 2 346 |
-| LegitMarket | 5 348 ₸ | 4,9% | 13 087 |
-| FowGame | 5 263 ₸ | 6,5% | 1 047 |
-| CrabPay | 5 236 ₸ | 7,1% | 9 895 |
-| SteamGifts official | 5 216 ₸ | 7,5% | 274 |
-| Global Games (самый покупаемый) | 5 050 ₸ | 11,0% | 1 947 506 |
+| Plumid | 5 350 ₸ | 4,8% | 2 422 |
+| LegitMarket | 5 348 ₸ | 4,9% | 13 140 |
+| FowGame | 5 263 ₸ | 6,5% | 1 055 |
+| CrabPay | 5 236 ₸ | 7,1% | 9 918 |
+| SteamGifts official | 5 216 ₸ | 7,5% | 285 |
+| Global Games (самый покупаемый) | 5 050 ₸ | 11,0% | 1 952 356 |
 
 Подробнее и с кнопками покупки: [пополнение Steam](https://key-radar.ru/popolnit-steam.html), [в тенге](https://key-radar.ru/popolnit-steam-kazahstan.html), [сколько комиссия](https://key-radar.ru/skolko-komissiya-steam.html).
 
@@ -83,7 +83,7 @@
 
 ## In English
 
-Open daily index of prices for AI subscriptions (ChatGPT, Claude, Gemini, Cursor and others) and Steam wallet top-ups in Russia, from [KeyRadar](https://key-radar.ru/), a price aggregator of sellers on ggsel.net. Data as of 2026-12-26 03:32 MSK, prices in RUB. Subscriptions on the buyer's own account are separated from ready-made seller accounts and shared access; 'from' prices count only sellers rated 4.7+ with 20+ sales. Steam top-up overpayment is the real seller rate on ggsel.net (KZT compared to the Bank of Russia rate).
+Open daily index of prices for AI subscriptions (ChatGPT, Claude, Gemini, Cursor and others) and Steam wallet top-ups in Russia, from [KeyRadar](https://key-radar.ru/), a price aggregator of sellers on ggsel.net. Data as of 2026-12-27 04:42 MSK, prices in RUB. Subscriptions on the buyer's own account are separated from ready-made seller accounts and shared access; 'from' prices count only sellers rated 4.7+ with 20+ sales. Steam top-up overpayment is the real seller rate on ggsel.net (KZT compared to the Bank of Russia rate).
 
 ## Лицензия
 
